@@ -1,0 +1,11 @@
+# Node / build output
+app/node_modules/
+app/dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large local data (Phase 2 outputs). The app does NOT need it at runtime.
+data/

@@ -1,0 +1,8 @@
+# Only needed to re-run app/scripts/*.py (export models, regenerate parity fixtures).
+# scikit-learn is pinned to the version the .pkl files were saved with.
+scikit-learn==1.7.2
+nltk
+pandas
+numpy
+scipy
+joblib
